@@ -1,147 +1,135 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- The meta tag sets the page's viewport to be mobile-friendly -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<head>
-  <meta charset="UTF-8">
-
-  <!-- The meta tag sets the page's viewport to be mobile-friendly -->
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Colmar Academy</title>
-
-  <!-- Incorporate external css styles here -->
-  <link rel="stylesheet" href="styles/styles.css">
-</head>
-
-<body class="container">
-
-
-  <!-- 1. Start of Navbar -->
-  <nav>
-    <a href="#">
-
-      <img class="logo" src="./assets/images/ic-logo.svg" alt="Colmar Academy Logo">
-
-      <span class="logoname logoname-bold">Colmar</span>
-      <span class="logoname logoname-light">Academy</span>
-    </a>
-
-    <ul>
-      <li><a href="#">On campus</a></li>
-      <li><a href="#">Online</a></li>
-      <li><a href="#">For companies</a></li>
-      <li><a href="#">Sign in</a></li>
-    </ul>
-  </nav>
-
-  <!-- End of Navbar -->
-
-
-
-  <!-- 2.  Start of header -->
-  <header class="imgcontainer">
-    <img src="./assets/images/banner.jpg" alt="Homepage Banner">
-  </header>
-  <header>
-    <div>
-      <h1>Learn something new everyday</h1>
-      <h2>Lorem ipsum dolor sit amet consectetur adipisicing elit.</h2>
-      <a href="#">Start here
+    <title>Colmar Academy</title>
+    <!-- Incorporate external css styles here -->
+    <link rel="stylesheet" href="./styles/styles.css" />
+  </head>
+  <body class="container">
+    <!-- 1. Start of Navbar -->
+    <nav>
+      <a href="#">
+        <img
+          class="logo"
+          src="./assets/images/ic-logo.svg"
+          alt="Colmar Academy Logo"
+        />
+        <span>Colmar</span>
+        <span>Academy</span>
       </a>
-    </div>
-  </header>
-  <!-- End of header -->
+      <ul>
+        <li><a href="#">On campus</a></li>
+        <li><a href="#">Online</a></li>
+        <li><a href="#">For companies</a></li>
+        <li><a href="#">Sign in</a></li>
+      </ul>
+    </nav>
+    <!-- End of Navbar -->
 
+    <!-- 1.1. Start of Mobile Navbar -->
+    
+    <!-- Mobile Navbar -->
+    <nav id="nav-mobile">
+        <a href="#"><img src="./assets/images/ic-logo.svg" alt="Colmar Academy Logo"></a>
+        <a href="#"><img src="./assets/images/ic-on-campus.svg" alt="On Campus Icon"></a>
+        <a href="#"><img src="./assets/images/ic-online.svg" alt="Online Icon"></a>
+        <a href="#"><img src="./assets/images/ic-login.svg" alt="Login Icon"></a>
+    </nav>
+    <!-- End of my Mobile Navbar -->
 
-  <!-- TODO -->
-  <!-- 3. Start of practice -->
-  <section class="practice">
-    <div class="imgcontainer">
-      <img src="./assets/images/information-main.jpg" alt="Practise Banner">
-    </div>
-    <div class="practice-text">
-      <h1>It doesn't hurt to keep practicing</h1>
-      <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Commodi dolores soluta nemo veritatis
-        repellat
-        deleniti autem itaque asperiores alias cumque? Inventore amet perferendis dicta iste eveniet
-        perspiciatis atque delectus dolorem.
-        <span>Emmanuel, Sr strategist at Hiring.com</span>
-      </p>
-    </div>
-  </section>
+    <!-- 2.  Start of header -->
+    <header class="imgcontainer">
+      <img src="./assets/images/banner.jpg" alt="" />
+    </header>
 
-  <!-- End of practice -->
-
-
-  <!-- TODO -->
-  <!-- 3.1. Start of events -->
-  <section class="events">
-    <div class="events-block">
-
-
-      <img src="./assets/images/information-orientation.jpg" alt="Event Orientation Image">
-
-      <div class="events-text">
-        <h3>Orientation Date</h3>
-        <p>Tue 10/11 & Wed 10/12 8am-3pm</p>
-        <a href="">Read More</a>
+    <header>
+      <div>
+        <h1>Learn something new everyday</h1>
+        <h2>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</h2>
+        <a href="#">Start here</a>
       </div>
-    </div>
+    </header>
+    <!-- End of header -->
 
-    <div class="events-block">
-
-      <img src="./assets/images/information-campus.jpg" alt="Event Orientation Image">
-      <div class="events-text">
-        <h3>Our Campus</h3>
-        <p>Find which campus is close to you</p>
-        <a href="#">Read More</a>
+    <!-- TODO -->
+    <!-- 3. Start of practice -->
+    <section class="practice">
+      <div class="imgcontainer">
+        <!-- TODO practice image -->
+        <img src="./assets/images/information-main.jpg" alt="" />
       </div>
-
-    </div>
-
-    <div class="events-block">
-
-
-      <img src="./assets/images/information-guest-lecture.jpg" alt="Event Orientation Image">
-
-      <div class="events-text">
-        <h3>Our Guest Lecture</h3>
-        <p>Join a keynote with Oliver Sack about music in medical treatment</p>
-        <a href="#">Read More</a>
+      <div class="practice-text">
+        <!-- TODO subheader and copywriting text -->
+        <h1>It doesn't hurt to keep practicing</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi nobis recusandae cumque dolorem tempora vitae alias atque quaerat tempore rem, repellat et exercitationem at aperiam quo laudantium ducimus. Nobis dolorem distinctio a vero itaque, culpa tempora dignissimos illum vitae hic similique? Impedit eaque explicabo reprehenderit doloremque dolore vel earum molestiae. <span>Emanuel, Sr Strategist at Hiring.com</span></p>
       </div>
+    </section>
+    <!-- End of practice -->
 
-    </div>
-  </section>
+    <!-- TODO -->
+    <!-- 3.1. Start of events -->
+    <section class="events">
+        <!-- Event Block 1 -->
+        <div class="events-block">
+            <img class="events-img-desktop" src="./assets/images/information-orientation.jpg" alt="">
+            <img class="events-img-mobile" src="./assets/images/information-orientation-mobile.jpg" alt="">
+            <div class="events-text">
+                <h3>Orientation Date</h3>
+                <p>Tue 10/11 &amp; Wed 10/12: 8am - 3pm</p>
+                <a href="#">Read more</a>
+            </div>
+        </div>
+        <!-- Event Block 2 -->
+        <div class="events-block">
+            <img class="events-img-desktop" src="./assets/images/information-campus.jpg" alt="">
+            <img class="events-img-mobile" src="./assets/images/information-campus-mobile.jpg" alt="">
+            <div class="events-text">
+                <h3>Our campus</h3>
+                <p>Find which campus is close to you</p>
+                <a href="#">Read more</a>
+            </div>
+        </div>
+        <!-- Event Block 3 -->
+        <div class="events-block">
+            <img class="events-img-desktop" src="./assets/images/information-guest-lecture.jpg" alt="">
+            <img class="events-img-mobile" src="./assets/images/information-guest-lecture-mobile.jpg" alt="">
+            <div class="events-text">
+                <h3>Our guest lecture</h3>
+                <p>Join a keynote with Oliver Sack about music and medical treatment</p>
+                <a href="#">Read more</a>
+            </div>
+        </div>
+    </section>
 
+    <!-- End of events -->
 
-  <!-- End of events -->
+    <!-- TODO (TO COMPLETE INDIVIDUALLY) -->
+    <!-- 4. Start of learning -->
+     
 
+    <!-- End of learning -->
 
-  <!-- TODO -->
-  <!-- 4. Start of learning -->
+    <!-- TODO (TO COMPLETE INDIVIDUALLY) -->
+    <!-- 5. Star of thesis -->
 
+    <!-- End of thesis -->
 
-  <!-- End of learning -->
-
-
-  <!-- TODO -->
-  <!-- 5. Star of thesis -->
-
-
-  <!-- End of thesis -->
-
-
-  <!-- TODO -->
-  <!-- 6. Start of footer -->
-  <Footer>
-    <p>&copy; 2024 Colmar Academy. All rights reserved.</p>
-    <ul>
-      <li><a href="#">Terms</a></li>
-      <li><a href="#">Privacy</a></li>
-    </ul>
-  </Footer>
-
-  <!-- End of footer -->
-
-</body>
-
+    <!-- TODO -->
+    <!-- 6. Start of footer -->
+    <footer>
+        <p>
+            &copy; 2026 Colmar Academy. All rights reserved.
+        </p>
+        <ul>
+            <li><a href="#">Terms</a></li>
+            <li><a href="#">Privacy</a></li>
+        </ul>
+    </footer>
+    <!-- End of footer -->
+  </body>
 </html>
+ 
